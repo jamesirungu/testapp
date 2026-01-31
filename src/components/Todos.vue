@@ -46,6 +46,7 @@ function createTodo() {
     </ul>
     <div>
       🥳 App successfully hosted. Try creating a new todo.
+      console.log("Hello from amplify app");
       <br />
       <a href="https://docs.amplify.aws/gen2/start/quickstart/nextjs-pages-router/">
         Review next steps of this tutorial.

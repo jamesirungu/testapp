@@ -5,6 +5,7 @@ import Todos from './components/Todos.vue'
 <template>
   <main>
     <Todos />
+    console.lo(secret('foo'))
   </main>
 </template>
 
